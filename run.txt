@@ -1,0 +1,2 @@
+javac MainApp.java StudentManager.java Student.java
+java MainApp
